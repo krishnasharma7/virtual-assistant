@@ -1,5 +1,11 @@
-import pandas as pd
+"""Generate template commands for the Resume, Seek and Repeat intents."""
+
 import random
+from pathlib import Path
+
+import pandas as pd
+
+OUT_PATH = Path(__file__).resolve().parent.parent / "data" / "resume_seek_repeat_intent_dataset.csv"
 
 # Function to generate sentence variations
 def generate_simple_variations(variations, count):
@@ -70,6 +76,6 @@ all_intents = (
 
 # Create DataFrame and save to CSV
 df = pd.DataFrame({"Command": all_commands, "Intent": all_intents})
-df.to_csv("resume_seek_repeat_intent_dataset.csv", index=False)
+df.to_csv(OUT_PATH, index=False)
 
-print("Dataset saved as resume_seek_repeat_intent_dataset.csv")
+print(f"Dataset saved as {OUT_PATH}")

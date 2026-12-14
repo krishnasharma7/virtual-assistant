@@ -1,4 +1,11 @@
-import requests_oauthlib
+"""One-time Spotify OAuth flow to get a refresh token for .env.
+
+1. In the Spotify Developer Dashboard, add https://oauth.pstmn.io/v1/browser-callback
+   as a Redirect URI for your app.
+2. Run this script, open the printed link, log in and approve.
+3. Paste the URL you are redirected to. Copy "refresh_token" from the output into .env.
+"""
+
 from dotenv import load_dotenv, find_dotenv
 import os
 load_dotenv(find_dotenv())
@@ -23,7 +30,6 @@ scope = [
      "playlist-read-private",
      "playlist-modify-private",
      "user-read-playback-state",
-     "playlist-modify-public",
      "user-follow-modify",
      "user-follow-read",
      "user-read-playback-position",

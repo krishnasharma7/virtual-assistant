@@ -1,0 +1,15 @@
+# Keras 3 (bundled with TensorFlow 2.16+) is needed to read the saved model weights
+tensorflow>=2.16
+tensorflow-hub>=0.16
+nltk
+numpy
+pandas
+requests
+requests-oauthlib
+python-dotenv
+SpeechRecognition
+# Microphone input for --voice (may need portaudio installed first)
+PyAudio
+# Only for loading the Random Forest baseline
+scikit-learn
+joblib
